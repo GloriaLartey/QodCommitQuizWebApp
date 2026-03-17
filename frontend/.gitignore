@@ -12,8 +12,17 @@ dist
 dist-ssr
 *.local
 .env
+
+
+# Backend
+backend/ts-node-express/node_modules
+backend/ts-node-express/.env
 build
+
+# Frontend
 frontend/deps
+node_modules
+
 
 # Editor directories and files
 .vscode/*
